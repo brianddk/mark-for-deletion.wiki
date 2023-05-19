@@ -25,3 +25,5 @@ Steps to update after clone
 
 1. `git submodule update --init --recursive` first time only
 2. `git pull --recurse-submodules`
+
+Forced commit
