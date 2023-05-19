@@ -1,6 +1,6 @@
 Managed to add Wiki as a submodule!
 
-Steps
+Steps to make
 
 1. `mkdir delme`
 2. `git clone https://github.com/brianddk/mark-for-deletion.git .`
@@ -13,3 +13,13 @@ Steps
 9. Commit all changes in submodule
 1. `cd ..` and commit all changes to supermodule
 1. `git push --recurse-submodules=on-demand` to push all
+
+Steps to clone (first time)
+
+1. `mkdir delme`
+2. `git clone --recursive https://github.com/brianddk/mark-for-deletion.git .`
+
+Steps to update after clone
+
+1. `git submodule update --init --recursive` first time only
+2. `git pull --recurse-submodules`
