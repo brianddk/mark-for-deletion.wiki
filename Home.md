@@ -12,7 +12,9 @@ Steps to make
 8. `npp ..\.git\modules\wiki\config` to fix up `[user]` section
 9. Commit all changes in submodule
 1. `cd ..` and commit all changes to supermodule
-1. `git push --recurse-submodules=on-demand` to push all
+1. `git submodule foreach --recursive 'git push' && git push`
+
+NOTE: `git push --recurse-submodules=on-demand` fails, [see SO](https://stackoverflow.com/a/56236629/4634229)
 
 Steps to clone (first time)
 
